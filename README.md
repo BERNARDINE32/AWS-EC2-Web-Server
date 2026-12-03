@@ -16,6 +16,8 @@
   2.Connected using EC2 instance connect in the browser
   3. Installed and started Apache with dnf and systemcl
   4. Created an index.html page in var/www/html
+
+
   5. verified the page by visisting the instance public IP address.
 
   ## What I Learned
